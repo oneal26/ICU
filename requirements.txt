@@ -1,0 +1,7 @@
+pydantic
+PyYAML
+watchdog
+psutil
+fastapi
+httpx
+jinja2

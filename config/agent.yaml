@@ -1,0 +1,22 @@
+agent:
+  name: infrastructure-compliance-utility
+  description: Monitors file system events and reports them.
+  monitored_paths:
+    - /var/log
+    - /home/martin/
+  exclusions:
+    - /tmp
+  event_types:
+    - CREATE
+    - MODIFY
+    - DELETE
+    - MOVE
+    - ATTRIB
+  collector_address: '127.0.0.2'
+  batch_size: 50
+  buffer_limits: 1
+  logging:
+    log_level: INFO
+  output:
+    type: file
+    path: /tmp/file_events
